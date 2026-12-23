@@ -1,8 +1,8 @@
 """Santa's funniest excuse for delivering the wrong gift.
 
-Writes one funny line in English to /output/entry.txt.
-Falls back to ./output/entry.txt when /output is not writable
-(local clean-dir test).
+Writes one funny line in English to /output/entry.txt: Santa
+explains the elves pack by weight, not by wish. Falls back to
+./output/entry.txt when /output is not writable (local test).
 """
 
 import os
