@@ -1,9 +1,11 @@
 """Santa's funniest excuse for delivering the wrong gift.
 
 Writes one funny line in English to /output/entry.txt: Santa
-explains the elves pack by weight, not by wish, so the goldfish
-got the grand piano. Falls back to ./output/entry.txt when
-/output is not writable (local test).
+blames the elves, who pack by weight rather than by wish, so
+the goldfish ended up with the grand piano and the kid gets
+the bowl. The line is 120 characters, inside the 1-200 limit,
+and is written as UTF-8. Falls back to ./output/entry.txt
+when /output is not writable (local test).
 """
 
 import os
